@@ -299,3 +299,28 @@ a {
         transition: none;
     }
 }
+
+
+/* Keyboard navigation: the bypass link is visible only while focused. */
+.skip-to-content {
+    position: fixed;
+    top: .75rem;
+    left: .75rem;
+    z-index: 1100;
+    max-width: calc(100% - 1.5rem);
+    padding: .8rem 1rem;
+    background: #fff;
+    color: #172b4d;
+    font-weight: 600;
+    transform: translateY(calc(-100% - 1rem));
+}
+.skip-to-content:focus {
+    transform: none;
+    outline: 3px solid #172b4d;
+    outline-offset: 3px;
+}
+#page-content { scroll-margin-top: 6rem; }
+#page-content:focus-visible { outline: 3px solid #172b4d; outline-offset: -3px; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+}

@@ -31,12 +31,13 @@
 
 
 <body>
+    <a class="skip-to-content" href="#page-content">Saltar para o conteúdo principal</a>
 
     <!-- ========================================
         NABVAR
     ========================================= -->
 
-    <nav class="navbar navbar-expand-lg sticky-top bg-white">
+    <nav class="navbar navbar-expand-lg sticky-top bg-white" aria-label="Navegação principal">
         <div class="container">
             <a class="navbar-brand" href="../index.html">
                 <img src="../images/icons/cesae-digital-logo1.png" alt="CESAE Digital" class="logo-cesae">
@@ -59,7 +60,7 @@
                         <a class="nav-link" href="parceiros.html">Parceiros</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" href="contactos.html">Contactos</a>
+                        <a class="nav-link active" aria-current="page" href="contactos.html">Contactos</a>
                     </li>
                     <li class="nav-item">
                         <a class="btn-login ms-lg-2" href="login.html" aria-label="Área reservada">
@@ -78,7 +79,7 @@
          CONTEÚDO PRINCIPAL
          ======================================== -->
 
-    <main class="container pb-5">
+    <main id="page-content" tabindex="-1" class="container pb-5">
 
 
         <!-- Cabeçalho -->
@@ -410,17 +411,17 @@
                     <nav aria-label="Redes sociais" class="d-flex gap-3">
 
                         <a href="https://www.instagram.com/cesae.digital" target="_blank" class="footer-link"
-                            aria-label="Instagram">
+                            aria-label="Instagram" rel="noopener noreferrer">
                             <i class="bi bi-instagram" aria-hidden="true"></i>
                         </a>
 
                         <a href="https://www.facebook.com/CesaeDigital" target="_blank" class="footer-link"
-                            aria-label="Facebook">
+                            aria-label="Facebook" rel="noopener noreferrer">
                             <i class="bi bi-facebook" aria-hidden="true"></i>
                         </a>
 
                         <a href="https://www.linkedin.com/school/cesae-digital/posts/?feedView=all" target="_blank"
-                            class="footer-link" aria-label="LinkedIn">
+                            class="footer-link" aria-label="LinkedIn" rel="noopener noreferrer">
                             <i class="bi bi-linkedin" aria-hidden="true"></i>
                         </a>
 
@@ -452,11 +453,11 @@
 
                     <ul class="list-unstyled footer-list">
                         <li><a href="https://www.cesaedigital.pt/fldrSite/pages/privacyPolicy.aspx" target="_blank"
-                                class="footer-link">Política de privacidade</a></li>
+                                class="footer-link" rel="noopener noreferrer">Política de privacidade</a></li>
                         <li><a href="https://www.cesaedigital.pt/fldrSite/pages/cookies.aspx" target="_blank"
-                                class="footer-link">Política de cookies</a></li>
+                                class="footer-link" rel="noopener noreferrer">Política de cookies</a></li>
                         <li><a href="https://www.cesaedigital.pt/fldrSite/pages/termsAndConditions.aspx" target="_blank"
-                                class="footer-link">Termos e condições</a></li>
+                                class="footer-link" rel="noopener noreferrer">Termos e condições</a></li>
                     </ul>
 
                 </nav>
